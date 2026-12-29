@@ -4,13 +4,13 @@ Another inference engine?
 
 ## Building blocks
 - [X] matmul
-- [ ] bias add, ReLU
-- [ ] XOR MLP passes
-- [ ] softmax
-- [ ] load weights from file
-- [ ] tokenizer
-- [ ] embedding lookup
-- [ ] RMSNorm
+- [X] bias add, ReLU
+- [X] XOR MLP passes
+- [X] softmax
+- [X] load weights from file
+- [X] tokenizer
+- [X] embedding lookup
+- [X] RMSNorm
 - [ ] RoPE (position encoding)
 - [ ] multi-head attention (grouped-query)
 - [ ] SiLU and SwiGLU MLP
