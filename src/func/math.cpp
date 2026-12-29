@@ -55,3 +55,14 @@ void RoPE(size_t pos, size_t head_dim, size_t n_heads, size_t n_kv_heads, T* q, 
         }
     }
 }
+
+/* dot prodcut function */
+template <typename T>
+T dot(size_t N, const T* A, const T* B) {
+    T output = 0;
+    for (size_t n = 0; n < N; n++) {
+        output += A[n] * B[n];
+    }
+
+    return output;
+}

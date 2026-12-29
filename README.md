@@ -11,12 +11,12 @@ Another inference engine?
 - [X] tokenizer
 - [X] embedding lookup
 - [X] RMSNorm
-- [ ] RoPE (position encoding)
-- [ ] multi-head attention (grouped-query)
+- [X] RoPE (position encoding)
+- [X] multi-head attention (grouped-query)
 - [ ] SiLU and SwiGLU MLP
 - [ ] transformer block and full forward pass
 - [ ] sampling (greedy, then temperature)
-- [ ] KV cache
+- [X] KV cache
 - [ ] batching
 
 ## Test models
