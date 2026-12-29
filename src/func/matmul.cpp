@@ -24,3 +24,16 @@ void matmul(size_t N, size_t P, size_t M,
        }
    }
 }
+
+template <typename T>
+void matvec(size_t out_dim, size_t in_dim, const T* W, const T* x, T* y) {
+    for (size_t out = 0; out < out_dim; out++) {
+        T value = 0;
+        for (size_t in = 0; in < in_dim; in++) { 
+            size_t index = out * in_dim + in; 
+            value += W[index] * x[in];
+        }
+        y[out] = value;
+    }
+}
+
