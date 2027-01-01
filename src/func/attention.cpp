@@ -1,3 +1,4 @@
+#pragma once
 #include "../kv_cache.hpp"
 #include "math.cpp"
 #include "softmax.cpp"

@@ -13,28 +13,10 @@ Another inference engine?
 - [X] RMSNorm
 - [X] RoPE (position encoding)
 - [X] multi-head attention (grouped-query)
-- [ ] SiLU and SwiGLU MLP
-- [ ] transformer block and full forward pass
-- [ ] sampling (greedy, then temperature)
+- [X] SiLU and SwiGLU MLP
+- [X] transformer block and full forward pass
+- [ ] sampling
 - [X] KV cache
-- [ ] batching
-
-## Test models
-
-### XOR MLP
-
-    h = relu(x W1 + b1)
-    y = h W2
-
-    W1 = [1 1]    b1 = [0 -1]    W2 = [ 1]
-         [1 1]                        [-2]
-
-| Input `x` | Expected `y` |
-|-----------|--------------|
-| [0, 0]    | 0            |
-| [0, 1]    | 1            |
-| [1, 0]    | 1            |
-| [1, 1]    | 0            |
 
 ### TinyStories `stories260K`
 

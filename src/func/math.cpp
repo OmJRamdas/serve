@@ -1,3 +1,4 @@
+#pragma once
 #include <cstddef>
 #include <cmath>
 
@@ -66,3 +67,22 @@ T dot(size_t N, const T* A, const T* B) {
 
     return output;
 }
+
+/* Resdiual add */
+template <typename T> 
+void residual_add(const size_t N, T* X, const T* delta) {
+    for (size_t i = 0; i < N; i++) {
+        X[i] += delta[i];
+    }
+}
+
+/* Elementwise mul */
+template <typename T>
+void elementwise_mul(const size_t N, const T* A, const T* B, T* Out) {
+    for (size_t i = 0; i < N; i++) {
+        Out[i] = A[i] * B[i]; 
+    }
+}
+
+
+
